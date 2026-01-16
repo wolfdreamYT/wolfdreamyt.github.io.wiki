@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="poster1.png" width="600">
+  <img src="https://www.wolfstudios.ca/poster1.png" width="600">
 </p>
 
 ## Contact Me
